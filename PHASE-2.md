@@ -6,4 +6,3 @@
 | 4       | Output Visualization      | Display shortest distance from fire station to node    | Graphic or text-based visualization                    | Abstraction, Pattern Recognition         |                    |                      |
 | ...     | ...                       | ...                                                  | ...                                                   | ...                                      | ...                  | ...                  |
 | n       |                           |                                                      |                                                       |                                          |                      |                      |
-
