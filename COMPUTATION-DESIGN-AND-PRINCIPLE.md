@@ -24,7 +24,7 @@
 | ------- | ------------------------------ | ----------------------------------------------------- | --------------------------------- | ------------------------------------------------------- |
 | 1       | Brave and Cautious Travel      | Travel till the dead end or breadth-wise              | NO                               | Algorithm for exploring map nodes              |
 | 2       | Pruning                        | Remove the not-required part                          | YES                              | Eliminating unnecessary paths in graph traversal          |
-| 6       | Hierarchical Data and Trees    | Organization of data                                  | NO                               | Structuring nodes in a hierarchical manner               |
+| 6       | Hierarchical Data and Trees    | Organization of data    (priority queue used)         | yes  | a priority queue is used to maintain and update the tentative shortest distances from the source node to all other nodes in the graph |
 | 5       | Level Order Traversal          | From each level, left to right                        | YES                              | Traversal of nodes                                        |
 | 7       | Edge Relaxation                | Select the minimum edge and make it part of solution   | YES                              | Optimization in finding the shortest path                 |
 | 9       | Kleene Closure                 | Transitive property                                   | NO                               | Not directly applicable to pathfinding optimization      |
