@@ -22,11 +22,11 @@
 ### Principles
 | SI. No. | Idea                           | Description                                           | Can you use this in your project? | How and where?                                         |
 | ------- | ------------------------------ | ----------------------------------------------------- | --------------------------------- | ------------------------------------------------------- |
-| 1       | Brave and Cautious Travel      | Travel till the dead end or breadth-wise              | NO                               | Algorithm for exploring map nodes              |
+| 1       | Brave and Cautious Travel      | Travel till the dead end or breadth-wise              | NO                               |no application             |
 | 2       | Pruning                        | Remove the not-required part                          | YES                              | Eliminating unnecessary paths in graph traversal          |
 | 6       | Hierarchical Data and Trees    | Organization of data    (priority queue used)         | yes  | a priority queue is used to maintain and update the tentative shortest distances from the source node to all other nodes in the graph |
 | 5       | Level Order Traversal          | From each level, left to right                        | YES                              | Traversal of nodes                                        |
 | 7       | Edge Relaxation                | Select the minimum edge and make it part of solution   | YES                              | Optimization in finding the shortest path                 |
-| 9       | Kleene Closure                 | Transitive property                                   | NO                               | Not directly applicable to pathfinding optimization      |
+| 9       | Kleene Closure                 | Transitive property                                   | NO                               | Not applicable to pathfinding optimization      |
 | 11      | Parental Dominance             | Maintain a priority data                              | NO                               | Not applicable to the current context of pathfinding      |
-| 12      | Prefix and Suffix              | Generate prefix and suffix                            | NO                               | Not directly applicable to pathfinding optimization      |
+| 12      | Prefix and Suffix              | Generate prefix and suffix                            | NO                               |not applicable to pathfinding optimization      |
