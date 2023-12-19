@@ -17,7 +17,7 @@
 | 5       | Dynamic Programming  | Smaller solutions contribute to larger          | Yes                               | Use dynamic programming to optimize shortest path computations by storing intermediate results of subproblems in Dijkstra's algorithm |
 | 6       | Greedy technique     | Select optimal choice in each iteration         | Yes                               | Utilize greedy approach to iteratively choose shortest paths between nodes for Dijkstra's algorithm |
 | 7       | Space and Time Tradeoff | Optimize time at the expense of space        | Yes                               | Balance memory usage and computation time by using matrices to represent the map for faster path calculations in Dijkstra's algorithm |
-| 8       | Backtracking         | Prune the not required state space tree element | No                                | *Fill in*                                              |
+| 8       | Backtracking         | Prune the not required state space tree element | No                                |                                               |
 
 ### Principles
 | SI. No. | Idea                           | Description                                           | Can you use this in your project? | How and where?                                         |
