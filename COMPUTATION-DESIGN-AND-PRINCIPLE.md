@@ -9,22 +9,22 @@
 ### Techniques
 | SI. No. | Idea                 | Description                                      | Can you use this in your project? | How and where?                                        |
 | ------- | -------------------- | ------------------------------------------------ | --------------------------------- | ------------------------------------------------------ |
-| 1       | Brute Force          | The definitional way of solving the problem      | BASED ON DESTINATION   |it is yes for worst-case scenarios ,also many irrelevant paths and performs redundant calculations                                       |
-| 2       | Divide and Conquer   | Divide the problem into smaller parts and solve | Yes                               | Divide large map into submaps (e.g., regions, quadrants) and apply Dijkstra's algorithm independently on each submap |
-| 3       | Decrease and Conquer | Decrease the input size in each solution phase  | Yes                               | Reducing the number of nodes to explore in each step. Iteratively selecting nodes with the shortest known distance. Exploring adjacent nodes, gradually solving for the entire graph |
+| 1       | Brute Force          | The definitional way of solving the problem      | BASED ON DESTINATION   |it is yes for worst-case scenarios ,also many irrelevant paths and performs redundant calculations also for worst case for searching in a tree                                      |
+| 2       | Divide and Conquer   | Divide the problem into smaller parts and solve | Yes                               | sorting the vertexes based on severity |
+| 3       | Decrease and Conquer | Decrease the input size in each solution phase  | no                              |  |
 | 4 | Transform and Conquer| Change the problem representation| yes (partially)  |all node considered unreachable from the source until the algorithm begins processing and updates these distances based on the actual paths found|
  by changing the values from infinity to    to value found                                     |
 | 5       | Dynamic Programming  | Smaller solutions contribute to larger          |     NO                      | AS THERE IS NO RECURRENCE RELATION|
 | 6       | Greedy technique     | Select optimal choice in each iteration         | Yes                               | Utilize greedy approach to iteratively choose shortest paths between nodes for Dijkstra's algorithm |
-| 7       | Space and Time Tradeoff | Optimize time at the expense of space        | Yes                               | Balance memory usage and computation time by using matrices to represent the map for faster path calculations in Dijkstra's algorithm |
-| 8       | Backtracking         | Prune the not required state space tree element | yes                                |  to trace the the parent                                              |
+| 7       | Space and Time Tradeoff | Optimize time at the expense of space        | no                              |  |
+| 8       | Backtracking         | Prune the not required state space tree element | yes                                |  to trace the the parent,also for merging the arrays                                               |
 
 ### Principles
 | SI. No. | Idea                           | Description                                           | Can you use this in your project? | How and where?                                         |
 | ------- | ------------------------------ | ----------------------------------------------------- | --------------------------------- | ------------------------------------------------------- |
-| 1       | Brave and Cautious Travel      | Travel till the dead end or breadth-wise              | yes                              |           |
-| 2       | Pruning                        | Remove the not-required part                          | YES                              | Eliminating unnecessary paths in graph traversal          |
-| 6       | Hierarchical Data and Trees    | Organization of data    (priority queue used)         | yes  | a priority queue is used to maintain and update the tentative shortest distances from the source node to all other nodes in the graph |
+| 1       | Brave and Cautious Travel      | Travel till the dead end or breadth-wise              | yes                              |   in djikstra for find in shortest path and distance        |
+| 2       | Pruning                        | Remove the not-required part                          | no                          | Eliminating           |
+| 6       | Hierarchical Data and Trees    | Organization of data             | yes  |arranging the data of office and firestaion information  |
 | 5       | Level Order Traversal          | From each level, left to right                        | YES                              | Traversal of nodes                                        |
 | 7       | Edge Relaxation                | Select the minimum edge and make it part of solution   | YES                              | Optimization in finding the shortest path                 |
 | 9       | Kleene Closure                 | Transitive property                                   | NO                               | Not applicable to pathfinding optimization      |
