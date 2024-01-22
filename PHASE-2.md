@@ -1,5 +1,5 @@
-| Si. No. | Functionality Name | Known | Unknown | Algorithms | Data Structures |
-| ------- | ------------------- | ----- | ------- | ---------- | --------------- |
+| Si. No. | Functionality Name | Known | Unknown | Algorithms | Data Structures | Principles | Design Techniques |
+| ------- | ------------------- | ----- | ------- | ---------- | ---------------|------------|-------------------|
 | 1       | createFireStationNode | Code to create a new FireStation node | Structure of FireStation node | - | FireStationNode* |
 | 2       | insertFireStation   | How to insert a FireStation node into a BST | Handling duplicates, balancing BST | Binary Search Tree (BST) | FireStationNode* |
 | 3       | searchFireStationByCode | Searching for a FireStation by code | Handling non-existing codes | Binary Search | - | FireStationNode* |
