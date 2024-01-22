@@ -17,12 +17,12 @@
 | 5       | Dynamic Programming  | Smaller solutions contribute to larger          |     NO                      | AS THERE IS NO RECURRENCE RELATION|
 | 6       | Greedy technique     | Select optimal choice in each iteration         | Yes                               | Utilize greedy approach to iteratively choose shortest paths between nodes for Dijkstra's algorithm |
 | 7       | Space and Time Tradeoff | Optimize time at the expense of space        | Yes                               | Balance memory usage and computation time by using matrices to represent the map for faster path calculations in Dijkstra's algorithm |
-| 8       | Backtracking         | Prune the not required state space tree element | No                                |                                               |
+| 8       | Backtracking         | Prune the not required state space tree element | yes                                |  to trace the the parent                                              |
 
 ### Principles
 | SI. No. | Idea                           | Description                                           | Can you use this in your project? | How and where?                                         |
 | ------- | ------------------------------ | ----------------------------------------------------- | --------------------------------- | ------------------------------------------------------- |
-| 1       | Brave and Cautious Travel      | Travel till the dead end or breadth-wise              | NO                               |no application             |
+| 1       | Brave and Cautious Travel      | Travel till the dead end or breadth-wise              | yes                              |           |
 | 2       | Pruning                        | Remove the not-required part                          | YES                              | Eliminating unnecessary paths in graph traversal          |
 | 6       | Hierarchical Data and Trees    | Organization of data    (priority queue used)         | yes  | a priority queue is used to maintain and update the tentative shortest distances from the source node to all other nodes in the graph |
 | 5       | Level Order Traversal          | From each level, left to right                        | YES                              | Traversal of nodes                                        |
