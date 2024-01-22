@@ -23,7 +23,7 @@
 | SI. No. | Idea                           | Description                                           | Can you use this in your project? | How and where?                                         |
 | ------- | ------------------------------ | ----------------------------------------------------- | --------------------------------- | ------------------------------------------------------- |
 | 1       | Brave and Cautious Travel      | Travel till the dead end or breadth-wise              | yes                              |   in djikstra for find in shortest path and distance        |
-| 2       | Pruning                        | Remove the not-required part                          | no                          | Eliminating           |
+| 2       | Pruning                        | Remove the not-required part                          | no                          |           |
 | 6       | Hierarchical Data and Trees    | Organization of data             | yes  |arranging the data of office and firestaion information  |
 | 5       | Level Order Traversal          | From each level, left to right                        | YES                              | Traversal of nodes                                        |
 | 7       | Edge Relaxation                | Select the minimum edge and make it part of solution   | YES                              | Optimization in finding the shortest path                 |
