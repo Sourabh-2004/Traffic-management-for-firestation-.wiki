@@ -27,6 +27,6 @@
 | 6       | Hierarchical Data and Trees    | Organization of data             | yes  |arranging the data of office and firestaion information  |
 | 5       | Level Order Traversal          | From each level, left to right                        | YES                              | Traversal of nodes                                        |
 | 7       | Edge Relaxation                | Select the minimum edge and make it part of solution   | YES                              | Optimization in finding the shortest path                 |
-| 9       | Kleene Closure                 | Transitive property                                   | NO                               | Not applicable to pathfinding optimization      |
-| 11      | Parental Dominance             | Maintain a priority data                              | NO                               | Not applicable to the current context of pathfinding      |
-| 12      | Prefix and Suffix              | Generate prefix and suffix                            | NO                               |not applicable to pathfinding optimization      |
+| 9       | Kleene Closure                 | Transitive property                                   | NO                               |       |
+| 11      | Parental Dominance             | Maintain a priority data                              | NO                               |       |
+| 12      | Prefix and Suffix              | Generate prefix and suffix                            | NO                               |       |
