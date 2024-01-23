@@ -29,4 +29,4 @@
 | 7       | Edge Relaxation                | Select the minimum edge and make it part of solution   | YES                              | Optimization in finding the shortest path                 |
 | 9       | Kleene Closure                 | Transitive property                                   | NO                               |       |
 | 11      | Parental Dominance             | Maintain a priority data                              | NO                               |       |
-| 12      | Prefix and Suffix              | Generate prefix and suffix                            | NO                               |       |
+| 12      | Prefix and Suffix              | Generate prefix and suffix                            | yes                              |  in kmp search algor     |
